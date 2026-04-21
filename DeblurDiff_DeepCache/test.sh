@@ -1,6 +1,6 @@
-CUDA_VISIBLE_DEVICES=7 python -u inference.py \
+CUDA_VISIBLE_DEVICES=1 python -u inference.py \
 --model ./checkpoint/model.pth \
---input  test/blur/ \
+--input  test/blur0/ \
 --output  results/ \
 --deepcache \
 --cache_interval 3 \
