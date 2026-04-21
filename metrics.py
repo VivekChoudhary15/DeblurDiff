@@ -42,6 +42,15 @@ EXPERIMENTS = {
         "MANIQA": 0.3783,
         "CLIP-IQA": 0.4784,
     },
+    "A-FloPS": {
+        "PSNR": 24.3816,
+        "SSIM": 0.7392,
+        "LPIPS": 0.2220,
+        "NIQE": 3.9817,
+        "MUSIQ": 52.5123,
+        "MANIQA": 0.3064,
+        "CLIP-IQA": 0.3760
+    }
 }
 
 

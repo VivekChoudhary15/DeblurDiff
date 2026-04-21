@@ -116,8 +116,8 @@ def evaluate(gt_folder, pred_folder, device="cuda"):
 # Run
 # -------------------------
 if __name__ == "__main__":
-    pred_folder = "./results/Real_image"
-    gt_folder = "./test_images/sharp"
+    pred_folder = "./results"
+    gt_folder = "./test/sharp"
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
 
